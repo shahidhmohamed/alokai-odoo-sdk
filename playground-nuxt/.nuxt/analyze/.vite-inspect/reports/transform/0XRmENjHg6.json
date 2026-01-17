@@ -1,0 +1,78 @@
+{
+  "resolvedId": "/Users/shoebghori/Desktop/Ghori/alokai/alokai-odoo-sdk/node_modules/nuxt/dist/app/plugins/chunk-reload.client.js",
+  "transforms": [
+    {
+      "name": "vite:load-fallback",
+      "result": "import { joinURL } from \"ufo\";\nimport { defineNuxtPlugin, useRuntimeConfig } from \"../nuxt.js\";\nimport { useRouter } from \"../composables/router.js\";\nimport { reloadNuxtApp } from \"../composables/chunk.js\";\nexport default defineNuxtPlugin({\n  name: \"nuxt:chunk-reload\",\n  setup(nuxtApp) {\n    const router = useRouter();\n    const config = useRuntimeConfig();\n    const chunkErrors = /* @__PURE__ */ new Set();\n    router.beforeEach(() => {\n      chunkErrors.clear();\n    });\n    nuxtApp.hook(\"app:chunkError\", ({ error }) => {\n      chunkErrors.add(error);\n    });\n    function reloadAppAtPath(to) {\n      const path = joinURL(config.app.baseURL, to.fullPath);\n      reloadNuxtApp({ path, persistState: true });\n    }\n    nuxtApp.hook(\"app:manifest:update\", () => {\n      router.beforeResolve(reloadAppAtPath);\n    });\n    router.onError((error, to) => {\n      if (chunkErrors.has(error)) {\n        reloadAppAtPath(to);\n      }\n    });\n  }\n});\n",
+      "start": 1768574182926,
+      "end": 1768574182947,
+      "sourcemaps": null
+    },
+    {
+      "name": "vite:esbuild",
+      "start": 1768574182947,
+      "end": 1768574182947,
+      "order": "normal"
+    },
+    {
+      "name": "vite:vue",
+      "start": 1768574182947,
+      "end": 1768574182947,
+      "order": "normal-normal"
+    },
+    {
+      "name": "nuxt:remove-plugin-metadata",
+      "start": 1768574182947,
+      "end": 1768574182947,
+      "order": "normal"
+    },
+    {
+      "name": "nuxt:module-preload-polyfill",
+      "start": 1768574182947,
+      "end": 1768574182947,
+      "order": "normal"
+    },
+    {
+      "name": "vite:define",
+      "start": 1768574182947,
+      "end": 1768574182947,
+      "order": "normal-normal"
+    },
+    {
+      "name": "nuxt:imports-transform",
+      "start": 1768574182947,
+      "end": 1768574182947,
+      "order": "post"
+    },
+    {
+      "name": "unctx:transform",
+      "start": 1768574182947,
+      "end": 1768574182948,
+      "order": "post-normal"
+    },
+    {
+      "name": "nuxt:runtime-paths-dep",
+      "start": 1768574182948,
+      "end": 1768574182948,
+      "order": "post"
+    },
+    {
+      "name": "nuxt:components:imports",
+      "start": 1768574182948,
+      "end": 1768574182948,
+      "order": "post"
+    },
+    {
+      "name": "nuxt:components-loader",
+      "start": 1768574182948,
+      "end": 1768574182948,
+      "order": "post"
+    },
+    {
+      "name": "vite:reporter",
+      "start": 1768574182948,
+      "end": 1768574182948,
+      "order": "normal"
+    }
+  ]
+}

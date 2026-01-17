@@ -1,0 +1,80 @@
+{
+  "resolvedId": "/Users/shoebghori/Desktop/Ghori/alokai/alokai-odoo-sdk/node_modules/nuxt/dist/app/composables/manifest.js",
+  "transforms": [
+    {
+      "name": "vite:load-fallback",
+      "result": "import { createMatcherFromExport, createRouter as createRadixRouter, toRouteMatcher } from \"radix3\";\nimport { defu } from \"defu\";\nimport { useNuxtApp, useRuntimeConfig } from \"../nuxt.js\";\nimport { appManifest as isAppManifestEnabled } from \"#build/nuxt.config.mjs\";\nimport { buildAssetsURL } from \"#internal/nuxt/paths\";\nlet manifest;\nlet matcher;\nfunction fetchManifest() {\n  if (!isAppManifestEnabled) {\n    throw new Error(\"[nuxt] app manifest should be enabled with `experimental.appManifest`\");\n  }\n  if (import.meta.server) {\n    manifest = import(\"#app-manifest\");\n  } else {\n    manifest = $fetch(buildAssetsURL(`builds/meta/${useRuntimeConfig().app.buildId}.json`), {\n      responseType: \"json\"\n    });\n  }\n  manifest.then((m) => {\n    matcher = createMatcherFromExport(m.matcher);\n  }).catch((e) => {\n    console.error(\"[nuxt] Error fetching app manifest.\", e);\n  });\n  return manifest;\n}\nexport function getAppManifest() {\n  if (!isAppManifestEnabled) {\n    throw new Error(\"[nuxt] app manifest should be enabled with `experimental.appManifest`\");\n  }\n  if (import.meta.server) {\n    useNuxtApp().ssrContext._preloadManifest = true;\n  }\n  return manifest || fetchManifest();\n}\nexport async function getRouteRules(arg) {\n  const path = typeof arg === \"string\" ? arg : arg.path;\n  if (import.meta.server) {\n    useNuxtApp().ssrContext._preloadManifest = true;\n    const _routeRulesMatcher = toRouteMatcher(\n      createRadixRouter({ routes: useRuntimeConfig().nitro.routeRules })\n    );\n    return defu({}, ..._routeRulesMatcher.matchAll(path).reverse());\n  }\n  await getAppManifest();\n  if (!matcher) {\n    console.error(\"[nuxt] Error creating app manifest matcher.\", matcher);\n    return {};\n  }\n  try {\n    return defu({}, ...matcher.matchAll(path).reverse());\n  } catch (e) {\n    console.error(\"[nuxt] Error matching route rules.\", e);\n    return {};\n  }\n}\n",
+      "start": 1768574182999,
+      "end": 1768574183042,
+      "sourcemaps": null
+    },
+    {
+      "name": "vite:esbuild",
+      "start": 1768574183042,
+      "end": 1768574183042,
+      "order": "normal"
+    },
+    {
+      "name": "vite:vue",
+      "start": 1768574183042,
+      "end": 1768574183042,
+      "order": "normal-normal"
+    },
+    {
+      "name": "nuxt:remove-plugin-metadata",
+      "start": 1768574183042,
+      "end": 1768574183042,
+      "order": "normal"
+    },
+    {
+      "name": "nuxt:module-preload-polyfill",
+      "start": 1768574183042,
+      "end": 1768574183042,
+      "order": "normal"
+    },
+    {
+      "name": "vite:define",
+      "result": "import { createMatcherFromExport, createRouter as createRadixRouter, toRouteMatcher } from \"radix3\";\nimport { defu } from \"defu\";\nimport { useNuxtApp, useRuntimeConfig } from \"../nuxt.js\";\nimport { appManifest as isAppManifestEnabled } from \"#build/nuxt.config.mjs\";\nimport { buildAssetsURL } from \"#internal/nuxt/paths\";\nlet manifest;\nlet matcher;\nfunction fetchManifest() {\n  if (!isAppManifestEnabled) {\n    throw new Error(\"[nuxt] app manifest should be enabled with `experimental.appManifest`\");\n  }\n  if (false) {\n    manifest = null;\n  } else {\n    manifest = $fetch(buildAssetsURL(`builds/meta/${useRuntimeConfig().app.buildId}.json`), {\n      responseType: \"json\"\n    });\n  }\n  manifest.then((m) => {\n    matcher = createMatcherFromExport(m.matcher);\n  }).catch((e) => {\n    console.error(\"[nuxt] Error fetching app manifest.\", e);\n  });\n  return manifest;\n}\nexport function getAppManifest() {\n  if (!isAppManifestEnabled) {\n    throw new Error(\"[nuxt] app manifest should be enabled with `experimental.appManifest`\");\n  }\n  if (false) {\n    useNuxtApp().ssrContext._preloadManifest = true;\n  }\n  return manifest || fetchManifest();\n}\nexport async function getRouteRules(arg) {\n  const path = typeof arg === \"string\" ? arg : arg.path;\n  if (false) {\n    useNuxtApp().ssrContext._preloadManifest = true;\n    const _routeRulesMatcher = toRouteMatcher(\n      createRadixRouter({ routes: useRuntimeConfig().nitro.routeRules })\n    );\n    return defu({}, ..._routeRulesMatcher.matchAll(path).reverse());\n  }\n  await getAppManifest();\n  if (!matcher) {\n    console.error(\"[nuxt] Error creating app manifest matcher.\", matcher);\n    return {};\n  }\n  try {\n    return defu({}, ...matcher.matchAll(path).reverse());\n  } catch (e) {\n    console.error(\"[nuxt] Error matching route rules.\", e);\n    return {};\n  }\n}\n",
+      "start": 1768574183042,
+      "end": 1768574183243,
+      "order": "normal-normal",
+      "sourcemaps": null
+    },
+    {
+      "name": "nuxt:imports-transform",
+      "start": 1768574183243,
+      "end": 1768574183244,
+      "order": "post"
+    },
+    {
+      "name": "unctx:transform",
+      "start": 1768574183244,
+      "end": 1768574183244,
+      "order": "post-normal"
+    },
+    {
+      "name": "nuxt:runtime-paths-dep",
+      "start": 1768574183244,
+      "end": 1768574183244,
+      "order": "post"
+    },
+    {
+      "name": "nuxt:components:imports",
+      "start": 1768574183244,
+      "end": 1768574183244,
+      "order": "post"
+    },
+    {
+      "name": "nuxt:components-loader",
+      "start": 1768574183244,
+      "end": 1768574183244,
+      "order": "post"
+    },
+    {
+      "name": "vite:reporter",
+      "start": 1768574183244,
+      "end": 1768574183244,
+      "order": "normal"
+    }
+  ]
+}

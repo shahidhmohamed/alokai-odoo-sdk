@@ -1,0 +1,17 @@
+{
+  "resolvedId": "virtual:nuxt:%2FUsers%2Fshoebghori%2FDesktop%2FGhori%2Falokai%2Falokai-odoo-sdk%2Fplayground-nuxt%2F.nuxt%2Fcss.mjs",
+  "transforms": [
+    {
+      "name": "__load__",
+      "result": "",
+      "start": 1768574183769,
+      "end": 1768574183769
+    },
+    {
+      "name": "vite:reporter",
+      "start": 1768574183769,
+      "end": 1768574183769,
+      "order": "normal"
+    }
+  ]
+}

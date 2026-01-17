@@ -1,0 +1,78 @@
+{
+  "resolvedId": "virtual:nuxt:%2FUsers%2Fshoebghori%2FDesktop%2FGhori%2Falokai%2Falokai-odoo-sdk%2Fplayground-nuxt%2F.nuxt%2Fcomponents.plugin.mjs",
+  "transforms": [
+    {
+      "name": "nuxt:virtual",
+      "result": "\nimport { defineNuxtPlugin } from '#app/nuxt'\nexport default defineNuxtPlugin({\n  name: 'nuxt:global-components',\n})\n",
+      "start": 1768574182925,
+      "end": 1768574182925,
+      "sourcemaps": null
+    },
+    {
+      "name": "vite:esbuild",
+      "start": 1768574182926,
+      "end": 1768574182926,
+      "order": "normal"
+    },
+    {
+      "name": "vite:vue",
+      "start": 1768574182926,
+      "end": 1768574182926,
+      "order": "normal-normal"
+    },
+    {
+      "name": "nuxt:remove-plugin-metadata",
+      "start": 1768574182926,
+      "end": 1768574182926,
+      "order": "normal"
+    },
+    {
+      "name": "nuxt:module-preload-polyfill",
+      "start": 1768574182926,
+      "end": 1768574182926,
+      "order": "normal"
+    },
+    {
+      "name": "vite:define",
+      "start": 1768574182926,
+      "end": 1768574182926,
+      "order": "normal-normal"
+    },
+    {
+      "name": "nuxt:imports-transform",
+      "start": 1768574182927,
+      "end": 1768574182927,
+      "order": "post"
+    },
+    {
+      "name": "unctx:transform",
+      "start": 1768574182927,
+      "end": 1768574182929,
+      "order": "post-normal"
+    },
+    {
+      "name": "nuxt:runtime-paths-dep",
+      "start": 1768574182929,
+      "end": 1768574182929,
+      "order": "post"
+    },
+    {
+      "name": "nuxt:components:imports",
+      "start": 1768574182929,
+      "end": 1768574182929,
+      "order": "post"
+    },
+    {
+      "name": "nuxt:components-loader",
+      "start": 1768574182929,
+      "end": 1768574182929,
+      "order": "post"
+    },
+    {
+      "name": "vite:reporter",
+      "start": 1768574182929,
+      "end": 1768574182929,
+      "order": "normal"
+    }
+  ]
+}

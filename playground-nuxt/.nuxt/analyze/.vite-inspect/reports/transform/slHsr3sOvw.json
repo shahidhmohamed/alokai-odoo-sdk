@@ -1,0 +1,78 @@
+{
+  "resolvedId": "virtual:nuxt:%2FUsers%2Fshoebghori%2FDesktop%2FGhori%2Falokai%2Falokai-odoo-sdk%2Fplayground-nuxt%2F.nuxt%2Fmiddleware.mjs",
+  "transforms": [
+    {
+      "name": "nuxt:virtual",
+      "result": "import manifest_45route_45rule from \"/Users/shoebghori/Desktop/Ghori/alokai/alokai-odoo-sdk/node_modules/nuxt/dist/app/middleware/manifest-route-rule.js\";\nexport const globalMiddleware = [\n  manifest_45route_45rule\n]\nexport const namedMiddleware = {}",
+      "start": 1768574182998,
+      "end": 1768574182998,
+      "sourcemaps": null
+    },
+    {
+      "name": "vite:esbuild",
+      "start": 1768574182999,
+      "end": 1768574182999,
+      "order": "normal"
+    },
+    {
+      "name": "vite:vue",
+      "start": 1768574182999,
+      "end": 1768574182999,
+      "order": "normal-normal"
+    },
+    {
+      "name": "nuxt:remove-plugin-metadata",
+      "start": 1768574182999,
+      "end": 1768574182999,
+      "order": "normal"
+    },
+    {
+      "name": "nuxt:module-preload-polyfill",
+      "start": 1768574182999,
+      "end": 1768574182999,
+      "order": "normal"
+    },
+    {
+      "name": "vite:define",
+      "start": 1768574182999,
+      "end": 1768574182999,
+      "order": "normal-normal"
+    },
+    {
+      "name": "nuxt:imports-transform",
+      "start": 1768574182999,
+      "end": 1768574182999,
+      "order": "post"
+    },
+    {
+      "name": "unctx:transform",
+      "start": 1768574182999,
+      "end": 1768574182999,
+      "order": "post-normal"
+    },
+    {
+      "name": "nuxt:runtime-paths-dep",
+      "start": 1768574182999,
+      "end": 1768574182999,
+      "order": "post"
+    },
+    {
+      "name": "nuxt:components:imports",
+      "start": 1768574182999,
+      "end": 1768574182999,
+      "order": "post"
+    },
+    {
+      "name": "nuxt:components-loader",
+      "start": 1768574182999,
+      "end": 1768574182999,
+      "order": "post"
+    },
+    {
+      "name": "vite:reporter",
+      "start": 1768574182999,
+      "end": 1768574182999,
+      "order": "normal"
+    }
+  ]
+}

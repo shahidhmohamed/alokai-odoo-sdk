@@ -1,0 +1,78 @@
+{
+  "resolvedId": "/Users/shoebghori/Desktop/Ghori/alokai/alokai-odoo-sdk/node_modules/nuxt/dist/app/components/injections.js",
+  "transforms": [
+    {
+      "name": "vite:load-fallback",
+      "result": "export const LayoutMetaSymbol = Symbol(\"layout-meta\");\nexport const PageRouteSymbol = Symbol(\"route\");\n",
+      "start": 1768574183008,
+      "end": 1768574183044,
+      "sourcemaps": null
+    },
+    {
+      "name": "vite:esbuild",
+      "start": 1768574183044,
+      "end": 1768574183044,
+      "order": "normal"
+    },
+    {
+      "name": "vite:vue",
+      "start": 1768574183044,
+      "end": 1768574183044,
+      "order": "normal-normal"
+    },
+    {
+      "name": "nuxt:remove-plugin-metadata",
+      "start": 1768574183044,
+      "end": 1768574183044,
+      "order": "normal"
+    },
+    {
+      "name": "nuxt:module-preload-polyfill",
+      "start": 1768574183044,
+      "end": 1768574183044,
+      "order": "normal"
+    },
+    {
+      "name": "vite:define",
+      "start": 1768574183044,
+      "end": 1768574183044,
+      "order": "normal-normal"
+    },
+    {
+      "name": "nuxt:imports-transform",
+      "start": 1768574183044,
+      "end": 1768574183044,
+      "order": "post"
+    },
+    {
+      "name": "unctx:transform",
+      "start": 1768574183044,
+      "end": 1768574183044,
+      "order": "post-normal"
+    },
+    {
+      "name": "nuxt:runtime-paths-dep",
+      "start": 1768574183044,
+      "end": 1768574183044,
+      "order": "post"
+    },
+    {
+      "name": "nuxt:components:imports",
+      "start": 1768574183045,
+      "end": 1768574183045,
+      "order": "post"
+    },
+    {
+      "name": "nuxt:components-loader",
+      "start": 1768574183045,
+      "end": 1768574183045,
+      "order": "post"
+    },
+    {
+      "name": "vite:reporter",
+      "start": 1768574183045,
+      "end": 1768574183045,
+      "order": "normal"
+    }
+  ]
+}

@@ -1,0 +1,98 @@
+{
+  "resolvedId": "/Users/shoebghori/Desktop/Ghori/alokai/alokai-odoo-sdk/node_modules/nuxt/dist/app/components/nuxt-error-page.vue",
+  "transforms": [
+    {
+      "name": "vite:load-fallback",
+      "result": "<template>\n  <ErrorTemplate v-bind=\"{ statusCode, statusMessage, description, stack }\" />\n</template>\n\n<script setup>\nimport { defineAsyncComponent } from \"vue\";\nimport { escapeHtml } from \"@vue/shared\";\nconst props = defineProps({\n  error: Object\n});\nconst _error = props.error;\nconst stacktrace = import.meta.dev && _error.stack ? _error.stack.split(\"\\n\").splice(1).map((line) => {\n  const text = line.replace(\"webpack:/\", \"\").replace(\".vue\", \".js\").trim();\n  return {\n    text,\n    internal: line.includes(\"node_modules\") && !line.includes(\".cache\") || line.includes(\"internal\") || line.includes(\"new Promise\")\n  };\n}).map((i) => `<span class=\"stack${i.internal ? \" internal\" : \"\"}\">${escapeHtml(i.text)}</span>`).join(\"\\n\") : \"\";\nconst statusCode = Number(_error.statusCode || 500);\nconst is404 = statusCode === 404;\nconst statusMessage = _error.statusMessage ?? (is404 ? \"Page Not Found\" : \"Internal Server Error\");\nconst description = _error.message || _error.toString();\nconst stack = import.meta.dev && !is404 ? _error.description || `<pre>${stacktrace}</pre>` : void 0;\nconst _Error404 = defineAsyncComponent(() => import(\"./error-404.vue\"));\nconst _Error = defineAsyncComponent(() => import(\"./error-500.vue\"));\nconst ErrorTemplate = is404 ? _Error404 : _Error;\n</script>\n",
+      "start": 1768574183018,
+      "end": 1768574183045,
+      "sourcemaps": null
+    },
+    {
+      "name": "vite:esbuild",
+      "start": 1768574183045,
+      "end": 1768574183045,
+      "order": "normal"
+    },
+    {
+      "name": "vite:vue",
+      "result": "import { unref as _unref, normalizeProps as _normalizeProps, guardReactiveProps as _guardReactiveProps, openBlock as _openBlock, createBlock as _createBlock } from \"vue\"\n\nimport { defineAsyncComponent } from \"vue\";\nimport { escapeHtml } from \"@vue/shared\";\n\nconst _sfc_main = {\n  __name: 'nuxt-error-page',\n  props: {\n  error: Object\n},\n  setup(__props) {\n\nconst props = __props;\nconst _error = props.error;\nconst stacktrace = import.meta.dev && _error.stack ? _error.stack.split(\"\\n\").splice(1).map((line) => {\n  const text = line.replace(\"webpack:/\", \"\").replace(\".vue\", \".js\").trim();\n  return {\n    text,\n    internal: line.includes(\"node_modules\") && !line.includes(\".cache\") || line.includes(\"internal\") || line.includes(\"new Promise\")\n  };\n}).map((i) => `<span class=\"stack${i.internal ? \" internal\" : \"\"}\">${escapeHtml(i.text)}</span>`).join(\"\\n\") : \"\";\nconst statusCode = Number(_error.statusCode || 500);\nconst is404 = statusCode === 404;\nconst statusMessage = _error.statusMessage ?? (is404 ? \"Page Not Found\" : \"Internal Server Error\");\nconst description = _error.message || _error.toString();\nconst stack = import.meta.dev && !is404 ? _error.description || `<pre>${stacktrace}</pre>` : void 0;\nconst _Error404 = defineAsyncComponent(() => import(\"./error-404.vue\"));\nconst _Error = defineAsyncComponent(() => import(\"./error-500.vue\"));\nconst ErrorTemplate = is404 ? _Error404 : _Error;\n\nreturn (_ctx, _cache) => {\n  return (_openBlock(), _createBlock(_unref(ErrorTemplate), _normalizeProps(_guardReactiveProps({ statusCode: _unref(statusCode), statusMessage: _unref(statusMessage), description: _unref(description), stack: _unref(stack) })), null, 16))\n}\n}\n\n}\n\n\n\nexport default _sfc_main",
+      "start": 1768574183045,
+      "end": 1768574183050,
+      "order": "normal-normal",
+      "sourcemaps": {
+        "mappings": ""
+      }
+    },
+    {
+      "name": "nuxt:remove-plugin-metadata",
+      "start": 1768574183050,
+      "end": 1768574183050,
+      "order": "normal"
+    },
+    {
+      "name": "nuxt:module-preload-polyfill",
+      "start": 1768574183050,
+      "end": 1768574183050,
+      "order": "normal"
+    },
+    {
+      "name": "vite:define",
+      "result": "import { unref as _unref, normalizeProps as _normalizeProps, guardReactiveProps as _guardReactiveProps, openBlock as _openBlock, createBlock as _createBlock } from \"vue\";\nimport { defineAsyncComponent } from \"vue\";\nimport { escapeHtml } from \"@vue/shared\";\nconst _sfc_main = {\n  __name: \"nuxt-error-page\",\n  props: {\n    error: Object\n  },\n  setup(__props) {\n    const props = __props;\n    const _error = props.error;\n    const stacktrace = false ? _error.stack.split(\"\\n\").splice(1).map((line) => {\n      const text = line.replace(\"webpack:/\", \"\").replace(\".vue\", \".js\").trim();\n      return {\n        text,\n        internal: line.includes(\"node_modules\") && !line.includes(\".cache\") || line.includes(\"internal\") || line.includes(\"new Promise\")\n      };\n    }).map((i) => `<span class=\"stack${i.internal ? \" internal\" : \"\"}\">${escapeHtml(i.text)}</span>`).join(\"\\n\") : \"\";\n    const statusCode = Number(_error.statusCode || 500);\n    const is404 = statusCode === 404;\n    const statusMessage = _error.statusMessage ?? (is404 ? \"Page Not Found\" : \"Internal Server Error\");\n    const description = _error.message || _error.toString();\n    const stack = false ? _error.description || `<pre>${stacktrace}</pre>` : void 0;\n    const _Error404 = defineAsyncComponent(() => import(\"./error-404.vue\"));\n    const _Error = defineAsyncComponent(() => import(\"./error-500.vue\"));\n    const ErrorTemplate = is404 ? _Error404 : _Error;\n    return (_ctx, _cache) => {\n      return _openBlock(), _createBlock(_unref(ErrorTemplate), _normalizeProps(_guardReactiveProps({ statusCode: _unref(statusCode), statusMessage: _unref(statusMessage), description: _unref(description), stack: _unref(stack) })), null, 16);\n    };\n  }\n};\nexport default _sfc_main;\n",
+      "start": 1768574183050,
+      "end": 1768574183243,
+      "order": "normal-normal",
+      "sourcemaps": null
+    },
+    {
+      "name": "vite:dynamic-import-vars",
+      "start": 1768574183243,
+      "end": 1768574183243,
+      "order": "normal-normal"
+    },
+    {
+      "name": "nuxt:imports-transform",
+      "start": 1768574183244,
+      "end": 1768574183244,
+      "order": "post"
+    },
+    {
+      "name": "unctx:transform",
+      "start": 1768574183244,
+      "end": 1768574183244,
+      "order": "post-normal"
+    },
+    {
+      "name": "nuxt:runtime-paths-dep",
+      "start": 1768574183244,
+      "end": 1768574183244,
+      "order": "post"
+    },
+    {
+      "name": "nuxt:components:imports",
+      "start": 1768574183244,
+      "end": 1768574183244,
+      "order": "post"
+    },
+    {
+      "name": "nuxt:components-loader",
+      "start": 1768574183244,
+      "end": 1768574183244,
+      "order": "post"
+    },
+    {
+      "name": "vite:build-import-analysis",
+      "result": "import { __vitePreload } from \"\u0000vite/preload-helper.js\";import { unref as _unref, normalizeProps as _normalizeProps, guardReactiveProps as _guardReactiveProps, openBlock as _openBlock, createBlock as _createBlock } from \"vue\";\nimport { defineAsyncComponent } from \"vue\";\nimport { escapeHtml } from \"@vue/shared\";\nconst _sfc_main = {\n  __name: \"nuxt-error-page\",\n  props: {\n    error: Object\n  },\n  setup(__props) {\n    const props = __props;\n    const _error = props.error;\n    const stacktrace = false ? _error.stack.split(\"\\n\").splice(1).map((line) => {\n      const text = line.replace(\"webpack:/\", \"\").replace(\".vue\", \".js\").trim();\n      return {\n        text,\n        internal: line.includes(\"node_modules\") && !line.includes(\".cache\") || line.includes(\"internal\") || line.includes(\"new Promise\")\n      };\n    }).map((i) => `<span class=\"stack${i.internal ? \" internal\" : \"\"}\">${escapeHtml(i.text)}</span>`).join(\"\\n\") : \"\";\n    const statusCode = Number(_error.statusCode || 500);\n    const is404 = statusCode === 404;\n    const statusMessage = _error.statusMessage ?? (is404 ? \"Page Not Found\" : \"Internal Server Error\");\n    const description = _error.message || _error.toString();\n    const stack = false ? _error.description || `<pre>${stacktrace}</pre>` : void 0;\n    const _Error404 = defineAsyncComponent(() => __vitePreload(() => import(\"./error-404.vue\"),__VITE_IS_MODERN__?__VITE_PRELOAD__:void 0,import.meta.url));\n    const _Error = defineAsyncComponent(() => __vitePreload(() => import(\"./error-500.vue\"),__VITE_IS_MODERN__?__VITE_PRELOAD__:void 0,import.meta.url));\n    const ErrorTemplate = is404 ? _Error404 : _Error;\n    return (_ctx, _cache) => {\n      return _openBlock(), _createBlock(_unref(ErrorTemplate), _normalizeProps(_guardReactiveProps({ statusCode: _unref(statusCode), statusMessage: _unref(statusMessage), description: _unref(description), stack: _unref(stack) })), null, 16);\n    };\n  }\n};\nexport default _sfc_main;\n",
+      "start": 1768574183244,
+      "end": 1768574183245,
+      "order": "normal-normal",
+      "sourcemaps": null
+    },
+    {
+      "name": "vite:reporter",
+      "start": 1768574183245,
+      "end": 1768574183245,
+      "order": "normal"
+    }
+  ]
+}

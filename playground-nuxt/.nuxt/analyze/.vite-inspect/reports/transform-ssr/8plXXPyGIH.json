@@ -1,0 +1,90 @@
+{
+  "resolvedId": "virtual:nuxt:%2FUsers%2Fshoebghori%2FDesktop%2FGhori%2Falokai%2Falokai-odoo-sdk%2Fplayground-nuxt%2F.nuxt%2Fplugins.server.mjs",
+  "transforms": [
+    {
+      "name": "nuxt:virtual",
+      "result": "import unhead_PtamfB47yqQY_Rh4zjrimgYJkXOrkZ_s7Rhm1JWaAcQ from \"/Users/shoebghori/Desktop/Ghori/alokai/alokai-odoo-sdk/node_modules/nuxt/dist/head/runtime/plugins/unhead.js\";\nimport router_nyHnpG4Kcu7grL1XzG3WOz1uk6bhVbqQBCR60aAjprg from \"/Users/shoebghori/Desktop/Ghori/alokai/alokai-odoo-sdk/node_modules/nuxt/dist/app/plugins/router.js\";\nimport revive_payload_server_Ws8SUMTo68XWM_TEhuJIQbORo_qC7bnyjJcGdGVwAYw from \"/Users/shoebghori/Desktop/Ghori/alokai/alokai-odoo-sdk/node_modules/nuxt/dist/app/plugins/revive-payload.server.js\";\nimport components_plugin_z4hgvsiddfKkfXTP6M8M4zG5Cb7sGnDhcryKVM45Di4 from \"/Users/shoebghori/Desktop/Ghori/alokai/alokai-odoo-sdk/playground-nuxt/.nuxt/components.plugin.mjs\";\nexport default [\n  unhead_PtamfB47yqQY_Rh4zjrimgYJkXOrkZ_s7Rhm1JWaAcQ,\n  router_nyHnpG4Kcu7grL1XzG3WOz1uk6bhVbqQBCR60aAjprg,\n  revive_payload_server_Ws8SUMTo68XWM_TEhuJIQbORo_qC7bnyjJcGdGVwAYw,\n  components_plugin_z4hgvsiddfKkfXTP6M8M4zG5Cb7sGnDhcryKVM45Di4\n]",
+      "start": 1768574183765,
+      "end": 1768574183765,
+      "sourcemaps": null
+    },
+    {
+      "name": "vite:esbuild",
+      "start": 1768574183766,
+      "end": 1768574183766,
+      "order": "normal"
+    },
+    {
+      "name": "vite:vue",
+      "start": 1768574183766,
+      "end": 1768574183766,
+      "order": "normal-normal"
+    },
+    {
+      "name": "nuxt:remove-plugin-metadata",
+      "start": 1768574183767,
+      "end": 1768574183767,
+      "order": "normal"
+    },
+    {
+      "name": "nuxt:remove-plugin-metadata",
+      "start": 1768574183767,
+      "end": 1768574183767,
+      "order": "normal"
+    },
+    {
+      "name": "vite:define",
+      "start": 1768574183767,
+      "end": 1768574183767,
+      "order": "normal-normal"
+    },
+    {
+      "name": "nuxt:imports-transform",
+      "start": 1768574183767,
+      "end": 1768574183768,
+      "order": "post"
+    },
+    {
+      "name": "nuxt:imports-transform",
+      "start": 1768574183767,
+      "end": 1768574183768,
+      "order": "post"
+    },
+    {
+      "name": "unctx:transform",
+      "start": 1768574183768,
+      "end": 1768574183768,
+      "order": "post-normal"
+    },
+    {
+      "name": "unctx:transform",
+      "start": 1768574183768,
+      "end": 1768574183768,
+      "order": "post-normal"
+    },
+    {
+      "name": "nuxt:components:imports",
+      "start": 1768574183768,
+      "end": 1768574183768,
+      "order": "post"
+    },
+    {
+      "name": "nuxt:tree-shake-template",
+      "start": 1768574183768,
+      "end": 1768574183768,
+      "order": "post"
+    },
+    {
+      "name": "nuxt:components-loader",
+      "start": 1768574183768,
+      "end": 1768574183768,
+      "order": "post"
+    },
+    {
+      "name": "vite:reporter",
+      "start": 1768574183768,
+      "end": 1768574183768,
+      "order": "normal"
+    }
+  ]
+}

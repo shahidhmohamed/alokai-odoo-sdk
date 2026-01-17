@@ -1,0 +1,90 @@
+{
+  "resolvedId": "/Users/shoebghori/Desktop/Ghori/alokai/alokai-odoo-sdk/node_modules/@unhead/vue/dist/plugins.mjs",
+  "transforms": [
+    {
+      "name": "vite:load-fallback",
+      "result": "export * from 'unhead/plugins';\n",
+      "start": 1768574183809,
+      "end": 1768574183861,
+      "sourcemaps": null
+    },
+    {
+      "name": "vite:esbuild",
+      "start": 1768574183861,
+      "end": 1768574183861,
+      "order": "normal"
+    },
+    {
+      "name": "vite:vue",
+      "start": 1768574183861,
+      "end": 1768574183861,
+      "order": "normal-normal"
+    },
+    {
+      "name": "nuxt:remove-plugin-metadata",
+      "start": 1768574183861,
+      "end": 1768574183861,
+      "order": "normal"
+    },
+    {
+      "name": "nuxt:remove-plugin-metadata",
+      "start": 1768574183861,
+      "end": 1768574183861,
+      "order": "normal"
+    },
+    {
+      "name": "vite:define",
+      "start": 1768574183861,
+      "end": 1768574183861,
+      "order": "normal-normal"
+    },
+    {
+      "name": "nuxt:imports-transform",
+      "start": 1768574183861,
+      "end": 1768574183861,
+      "order": "post"
+    },
+    {
+      "name": "nuxt:imports-transform",
+      "start": 1768574183861,
+      "end": 1768574183861,
+      "order": "post"
+    },
+    {
+      "name": "unctx:transform",
+      "start": 1768574183861,
+      "end": 1768574183861,
+      "order": "post-normal"
+    },
+    {
+      "name": "unctx:transform",
+      "start": 1768574183861,
+      "end": 1768574183861,
+      "order": "post-normal"
+    },
+    {
+      "name": "nuxt:components:imports",
+      "start": 1768574183861,
+      "end": 1768574183861,
+      "order": "post"
+    },
+    {
+      "name": "nuxt:tree-shake-template",
+      "start": 1768574183861,
+      "end": 1768574183861,
+      "order": "post"
+    },
+    {
+      "name": "nuxt:components-loader",
+      "start": 1768574183861,
+      "end": 1768574183861,
+      "order": "post"
+    },
+    {
+      "name": "vite:reporter",
+      "start": 1768574183861,
+      "end": 1768574183861,
+      "order": "normal"
+    }
+  ]
+}

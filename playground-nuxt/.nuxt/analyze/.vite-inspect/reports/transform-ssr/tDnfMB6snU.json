@@ -1,0 +1,104 @@
+{
+  "resolvedId": "/Users/shoebghori/Desktop/Ghori/alokai/alokai-odoo-sdk/node_modules/nuxt/dist/head/runtime/plugins/unhead.js",
+  "transforms": [
+    {
+      "name": "vite:load-fallback",
+      "result": "import { createHead as createClientHead, renderDOMHead } from \"@unhead/vue/client\";\nimport { defineNuxtPlugin } from \"#app/nuxt\";\nimport unheadOptions from \"#build/unhead-options.mjs\";\nexport default defineNuxtPlugin({\n  name: \"nuxt:head\",\n  enforce: \"pre\",\n  setup(nuxtApp) {\n    const head = import.meta.server ? nuxtApp.ssrContext.head : createClientHead(unheadOptions);\n    nuxtApp.vueApp.use(head);\n    if (import.meta.client) {\n      let pauseDOMUpdates = true;\n      const syncHead = async () => {\n        pauseDOMUpdates = false;\n        await renderDOMHead(head);\n      };\n      head.hooks.hook(\"dom:beforeRender\", (context) => {\n        context.shouldRender = !pauseDOMUpdates;\n      });\n      nuxtApp.hooks.hook(\"page:start\", () => {\n        pauseDOMUpdates = true;\n      });\n      nuxtApp.hooks.hook(\"page:finish\", () => {\n        if (!nuxtApp.isHydrating) {\n          syncHead();\n        }\n      });\n      nuxtApp.hooks.hook(\"app:error\", syncHead);\n      nuxtApp.hooks.hook(\"app:suspense:resolve\", syncHead);\n    }\n  }\n});\n",
+      "start": 1768574183772,
+      "end": 1768574183791,
+      "sourcemaps": null
+    },
+    {
+      "name": "vite:esbuild",
+      "start": 1768574183791,
+      "end": 1768574183791,
+      "order": "normal"
+    },
+    {
+      "name": "vite:vue",
+      "start": 1768574183791,
+      "end": 1768574183791,
+      "order": "normal-normal"
+    },
+    {
+      "name": "nuxt:remove-plugin-metadata",
+      "start": 1768574183791,
+      "end": 1768574183791,
+      "order": "normal"
+    },
+    {
+      "name": "nuxt:remove-plugin-metadata",
+      "start": 1768574183791,
+      "end": 1768574183791,
+      "order": "normal"
+    },
+    {
+      "name": "vite:define",
+      "result": "import { createHead as createClientHead, renderDOMHead } from \"@unhead/vue/client\";\nimport { defineNuxtPlugin } from \"#app/nuxt\";\nimport unheadOptions from \"#build/unhead-options.mjs\";\nexport default defineNuxtPlugin({\n  name: \"nuxt:head\",\n  enforce: \"pre\",\n  setup(nuxtApp) {\n    const head = true ? nuxtApp.ssrContext.head : createClientHead(unheadOptions);\n    nuxtApp.vueApp.use(head);\n    if (false) {\n      let pauseDOMUpdates = true;\n      const syncHead = async () => {\n        pauseDOMUpdates = false;\n        await renderDOMHead(head);\n      };\n      head.hooks.hook(\"dom:beforeRender\", (context) => {\n        context.shouldRender = !pauseDOMUpdates;\n      });\n      nuxtApp.hooks.hook(\"page:start\", () => {\n        pauseDOMUpdates = true;\n      });\n      nuxtApp.hooks.hook(\"page:finish\", () => {\n        if (!nuxtApp.isHydrating) {\n          syncHead();\n        }\n      });\n      nuxtApp.hooks.hook(\"app:error\", syncHead);\n      nuxtApp.hooks.hook(\"app:suspense:resolve\", syncHead);\n    }\n  }\n});\n",
+      "start": 1768574183791,
+      "end": 1768574183804,
+      "order": "normal-normal",
+      "sourcemaps": "{\n  \"version\": 3,\n  \"sources\": [\"/Users/shoebghori/Desktop/Ghori/alokai/alokai-odoo-sdk/node_modules/nuxt/dist/head/runtime/plugins/unhead.js\"],\n  \"sourcesContent\": [\"import { createHead as createClientHead, renderDOMHead } from \\\"@unhead/vue/client\\\";\\nimport { defineNuxtPlugin } from \\\"#app/nuxt\\\";\\nimport unheadOptions from \\\"#build/unhead-options.mjs\\\";\\nexport default defineNuxtPlugin({\\n  name: \\\"nuxt:head\\\",\\n  enforce: \\\"pre\\\",\\n  setup(nuxtApp) {\\n    const head = import.meta.server ? nuxtApp.ssrContext.head : createClientHead(unheadOptions);\\n    nuxtApp.vueApp.use(head);\\n    if (import.meta.client) {\\n      let pauseDOMUpdates = true;\\n      const syncHead = async () => {\\n        pauseDOMUpdates = false;\\n        await renderDOMHead(head);\\n      };\\n      head.hooks.hook(\\\"dom:beforeRender\\\", (context) => {\\n        context.shouldRender = !pauseDOMUpdates;\\n      });\\n      nuxtApp.hooks.hook(\\\"page:start\\\", () => {\\n        pauseDOMUpdates = true;\\n      });\\n      nuxtApp.hooks.hook(\\\"page:finish\\\", () => {\\n        if (!nuxtApp.isHydrating) {\\n          syncHead();\\n        }\\n      });\\n      nuxtApp.hooks.hook(\\\"app:error\\\", syncHead);\\n      nuxtApp.hooks.hook(\\\"app:suspense:resolve\\\", syncHead);\\n    }\\n  }\\n});\\n\"],\n  \"mappings\": \"AAAA,SAAS,cAAc,kBAAkB,qBAAqB;AAC9D,SAAS,wBAAwB;AACjC,OAAO,mBAAmB;AAC1B,eAAe,iBAAiB;AAAA,EAC9B,MAAM;AAAA,EACN,SAAS;AAAA,EACT,MAAM,SAAS;AACb,UAAM,OAAO,OAAqB,QAAQ,WAAW,OAAO,iBAAiB,aAAa;AAC1F,YAAQ,OAAO,IAAI,IAAI;AACvB,QAAI,OAAoB;AACtB,UAAI,kBAAkB;AACtB,YAAM,WAAW,YAAY;AAC3B,0BAAkB;AAClB,cAAM,cAAc,IAAI;AAAA,MAC1B;AACA,WAAK,MAAM,KAAK,oBAAoB,CAAC,YAAY;AAC/C,gBAAQ,eAAe,CAAC;AAAA,MAC1B,CAAC;AACD,cAAQ,MAAM,KAAK,cAAc,MAAM;AACrC,0BAAkB;AAAA,MACpB,CAAC;AACD,cAAQ,MAAM,KAAK,eAAe,MAAM;AACtC,YAAI,CAAC,QAAQ,aAAa;AACxB,mBAAS;AAAA,QACX;AAAA,MACF,CAAC;AACD,cAAQ,MAAM,KAAK,aAAa,QAAQ;AACxC,cAAQ,MAAM,KAAK,wBAAwB,QAAQ;AAAA,IACrD;AAAA,EACF;AACF,CAAC;\",\n  \"names\": []\n}\n"
+    },
+    {
+      "name": "nuxt:head:unhead-imports",
+      "start": 1768574183804,
+      "end": 1768574183804,
+      "order": "post-normal"
+    },
+    {
+      "name": "nuxt:head:unhead-imports",
+      "start": 1768574183804,
+      "end": 1768574183804,
+      "order": "post-normal"
+    },
+    {
+      "name": "nuxt:imports-transform",
+      "start": 1768574183804,
+      "end": 1768574183804,
+      "order": "post"
+    },
+    {
+      "name": "nuxt:imports-transform",
+      "start": 1768574183804,
+      "end": 1768574183804,
+      "order": "post"
+    },
+    {
+      "name": "unctx:transform",
+      "start": 1768574183804,
+      "end": 1768574183804,
+      "order": "post-normal"
+    },
+    {
+      "name": "unctx:transform",
+      "start": 1768574183804,
+      "end": 1768574183804,
+      "order": "post-normal"
+    },
+    {
+      "name": "nuxt:components:imports",
+      "start": 1768574183804,
+      "end": 1768574183804,
+      "order": "post"
+    },
+    {
+      "name": "nuxt:tree-shake-template",
+      "start": 1768574183804,
+      "end": 1768574183804,
+      "order": "post"
+    },
+    {
+      "name": "nuxt:components-loader",
+      "start": 1768574183804,
+      "end": 1768574183804,
+      "order": "post"
+    },
+    {
+      "name": "vite:reporter",
+      "start": 1768574183804,
+      "end": 1768574183804,
+      "order": "normal"
+    }
+  ]
+}

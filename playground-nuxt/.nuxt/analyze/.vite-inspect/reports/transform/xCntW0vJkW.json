@@ -1,0 +1,78 @@
+{
+  "resolvedId": "virtual:nuxt:%2FUsers%2Fshoebghori%2FDesktop%2FGhori%2Falokai%2Falokai-odoo-sdk%2Fplayground-nuxt%2F.nuxt%2Fplugins.client.mjs",
+  "transforms": [
+    {
+      "name": "nuxt:virtual",
+      "result": "import revive_payload_client_lyWX1wvL7rSItZC0SHHXlpXViCrvKJ1yqCDTSoqslF0 from \"/Users/shoebghori/Desktop/Ghori/alokai/alokai-odoo-sdk/node_modules/nuxt/dist/app/plugins/revive-payload.client.js\";\nimport unhead_PtamfB47yqQY_Rh4zjrimgYJkXOrkZ_s7Rhm1JWaAcQ from \"/Users/shoebghori/Desktop/Ghori/alokai/alokai-odoo-sdk/node_modules/nuxt/dist/head/runtime/plugins/unhead.js\";\nimport router_nyHnpG4Kcu7grL1XzG3WOz1uk6bhVbqQBCR60aAjprg from \"/Users/shoebghori/Desktop/Ghori/alokai/alokai-odoo-sdk/node_modules/nuxt/dist/app/plugins/router.js\";\nimport payload_client_X0_XABaJEN3mXNpLz5RSfZdoLq_diKzZIWPF4HinC5Q from \"/Users/shoebghori/Desktop/Ghori/alokai/alokai-odoo-sdk/node_modules/nuxt/dist/app/plugins/payload.client.js\";\nimport navigation_repaint_client_ZJ5GCYdi5wuazfUSPOwEPRbbU_oPgLFgZbKGOei_dc0 from \"/Users/shoebghori/Desktop/Ghori/alokai/alokai-odoo-sdk/node_modules/nuxt/dist/app/plugins/navigation-repaint.client.js\";\nimport check_outdated_build_client_kRdP0hsyNSWRJESGlaqVgRQ1Bgm0NpNaCfqmEeSNd0I from \"/Users/shoebghori/Desktop/Ghori/alokai/alokai-odoo-sdk/node_modules/nuxt/dist/app/plugins/check-outdated-build.client.js\";\nimport chunk_reload_client_x05C_tQGwZj13_VNB3Soz0TV8ALoiwkuOXzHHEW9mKk from \"/Users/shoebghori/Desktop/Ghori/alokai/alokai-odoo-sdk/node_modules/nuxt/dist/app/plugins/chunk-reload.client.js\";\nimport components_plugin_z4hgvsiddfKkfXTP6M8M4zG5Cb7sGnDhcryKVM45Di4 from \"/Users/shoebghori/Desktop/Ghori/alokai/alokai-odoo-sdk/playground-nuxt/.nuxt/components.plugin.mjs\";\nexport default [\n  revive_payload_client_lyWX1wvL7rSItZC0SHHXlpXViCrvKJ1yqCDTSoqslF0,\n  unhead_PtamfB47yqQY_Rh4zjrimgYJkXOrkZ_s7Rhm1JWaAcQ,\n  router_nyHnpG4Kcu7grL1XzG3WOz1uk6bhVbqQBCR60aAjprg,\n  payload_client_X0_XABaJEN3mXNpLz5RSfZdoLq_diKzZIWPF4HinC5Q,\n  navigation_repaint_client_ZJ5GCYdi5wuazfUSPOwEPRbbU_oPgLFgZbKGOei_dc0,\n  check_outdated_build_client_kRdP0hsyNSWRJESGlaqVgRQ1Bgm0NpNaCfqmEeSNd0I,\n  chunk_reload_client_x05C_tQGwZj13_VNB3Soz0TV8ALoiwkuOXzHHEW9mKk,\n  components_plugin_z4hgvsiddfKkfXTP6M8M4zG5Cb7sGnDhcryKVM45Di4\n]",
+      "start": 1768574182908,
+      "end": 1768574182908,
+      "sourcemaps": null
+    },
+    {
+      "name": "vite:esbuild",
+      "start": 1768574182911,
+      "end": 1768574182911,
+      "order": "normal"
+    },
+    {
+      "name": "vite:vue",
+      "start": 1768574182911,
+      "end": 1768574182911,
+      "order": "normal-normal"
+    },
+    {
+      "name": "nuxt:remove-plugin-metadata",
+      "start": 1768574182912,
+      "end": 1768574182912,
+      "order": "normal"
+    },
+    {
+      "name": "nuxt:module-preload-polyfill",
+      "start": 1768574182912,
+      "end": 1768574182912,
+      "order": "normal"
+    },
+    {
+      "name": "vite:define",
+      "start": 1768574182912,
+      "end": 1768574182912,
+      "order": "normal-normal"
+    },
+    {
+      "name": "nuxt:imports-transform",
+      "start": 1768574182913,
+      "end": 1768574182918,
+      "order": "post"
+    },
+    {
+      "name": "unctx:transform",
+      "start": 1768574182918,
+      "end": 1768574182918,
+      "order": "post-normal"
+    },
+    {
+      "name": "nuxt:runtime-paths-dep",
+      "start": 1768574182918,
+      "end": 1768574182918,
+      "order": "post"
+    },
+    {
+      "name": "nuxt:components:imports",
+      "start": 1768574182918,
+      "end": 1768574182918,
+      "order": "post"
+    },
+    {
+      "name": "nuxt:components-loader",
+      "start": 1768574182920,
+      "end": 1768574182920,
+      "order": "post"
+    },
+    {
+      "name": "vite:reporter",
+      "start": 1768574182921,
+      "end": 1768574182921,
+      "order": "normal"
+    }
+  ]
+}

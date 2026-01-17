@@ -1,0 +1,22 @@
+FROM node:20-alpine AS build
+
+RUN apk add --no-cache python3 py3-setuptools make g++
+
+WORKDIR /app
+COPY package.json yarn.lock tsconfig.base.json ./
+COPY packages ./packages
+COPY playground-nuxt ./playground-nuxt
+
+RUN corepack enable && yarn install
+RUN yarn --cwd playground-nuxt/app build
+
+FROM node:20-alpine AS runner
+WORKDIR /app
+ENV NODE_ENV=production
+ENV NITRO_HOST=0.0.0.0
+ENV NITRO_PORT=3000
+
+COPY --from=build /app/playground-nuxt/app/.output ./playground-nuxt/app/.output
+
+EXPOSE 3000
+CMD ["node", "playground-nuxt/app/.output/server/index.mjs"]

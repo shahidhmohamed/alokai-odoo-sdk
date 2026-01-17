@@ -1,0 +1,90 @@
+{
+  "resolvedId": "/Users/shoebghori/Desktop/Ghori/alokai/alokai-odoo-sdk/node_modules/@unhead/vue/dist/index.mjs",
+  "transforms": [
+    {
+      "name": "vite:load-fallback",
+      "result": "import { createUnhead } from 'unhead';\nexport { createUnhead } from 'unhead';\nexport { h as headSymbol, i as injectHead, u as useHead, a as useHeadSafe, b as useSeoMeta, c as useServerHead, d as useServerHeadSafe, e as useServerSeoMeta } from './shared/vue.Bm-NbY4b.mjs';\nexport { resolveUnrefHeadInput } from './utils.mjs';\nexport { V as VueHeadMixin } from './shared/vue.BVUAdATk.mjs';\nexport { u as useScript } from './shared/vue.CeCEzk2b.mjs';\nimport 'unhead/plugins';\nimport 'unhead/utils';\nimport 'vue';\nimport './shared/vue.N9zWjxoK.mjs';\nimport 'unhead/scripts';\n\nconst unheadVueComposablesImports = {\n  \"@unhead/vue\": [\"injectHead\", \"useHead\", \"useSeoMeta\", \"useHeadSafe\", \"useServerHead\", \"useServerSeoMeta\", \"useServerHeadSafe\"]\n};\n\nconst createHeadCore = createUnhead;\n\nexport { createHeadCore, unheadVueComposablesImports };\n",
+      "start": 1768574183165,
+      "end": 1768574183242,
+      "sourcemaps": null
+    },
+    {
+      "name": "vite:esbuild",
+      "start": 1768574183242,
+      "end": 1768574183242,
+      "order": "normal"
+    },
+    {
+      "name": "vite:vue",
+      "start": 1768574183242,
+      "end": 1768574183242,
+      "order": "normal-normal"
+    },
+    {
+      "name": "nuxt:remove-plugin-metadata",
+      "start": 1768574183242,
+      "end": 1768574183242,
+      "order": "normal"
+    },
+    {
+      "name": "nuxt:module-preload-polyfill",
+      "start": 1768574183242,
+      "end": 1768574183242,
+      "order": "normal"
+    },
+    {
+      "name": "vite:define",
+      "start": 1768574183242,
+      "end": 1768574183242,
+      "order": "normal-normal"
+    },
+    {
+      "name": "nuxt:head:unhead-imports",
+      "start": 1768574183242,
+      "end": 1768574183242,
+      "order": "post-normal"
+    },
+    {
+      "name": "nuxt:imports-transform",
+      "start": 1768574183242,
+      "end": 1768574183242,
+      "order": "post"
+    },
+    {
+      "name": "unctx:transform",
+      "start": 1768574183242,
+      "end": 1768574183242,
+      "order": "post-normal"
+    },
+    {
+      "name": "nuxt:runtime-paths-dep",
+      "start": 1768574183243,
+      "end": 1768574183243,
+      "order": "post"
+    },
+    {
+      "name": "nuxt:components:imports",
+      "start": 1768574183243,
+      "end": 1768574183243,
+      "order": "post"
+    },
+    {
+      "name": "nuxt:components-loader",
+      "start": 1768574183243,
+      "end": 1768574183243,
+      "order": "post"
+    },
+    {
+      "name": "nuxt:tree-shake-composables:transform",
+      "start": 1768574183243,
+      "end": 1768574183243,
+      "order": "post-normal"
+    },
+    {
+      "name": "vite:reporter",
+      "start": 1768574183243,
+      "end": 1768574183243,
+      "order": "normal"
+    }
+  ]
+}

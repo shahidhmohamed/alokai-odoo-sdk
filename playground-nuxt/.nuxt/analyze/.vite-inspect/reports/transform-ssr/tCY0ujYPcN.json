@@ -1,0 +1,92 @@
+{
+  "resolvedId": "virtual:nuxt:%2FUsers%2Fshoebghori%2FDesktop%2FGhori%2Falokai%2Falokai-odoo-sdk%2Fplayground-nuxt%2F.nuxt%2Fcomponents.islands.mjs",
+  "transforms": [
+    {
+      "name": "nuxt:virtual",
+      "result": "import { defineAsyncComponent } from 'vue'\nexport const islandComponents = import.meta.client ? {} : {\n\n}",
+      "start": 1768574183849,
+      "end": 1768574183849,
+      "sourcemaps": null
+    },
+    {
+      "name": "vite:esbuild",
+      "start": 1768574183850,
+      "end": 1768574183850,
+      "order": "normal"
+    },
+    {
+      "name": "vite:vue",
+      "start": 1768574183850,
+      "end": 1768574183850,
+      "order": "normal-normal"
+    },
+    {
+      "name": "nuxt:remove-plugin-metadata",
+      "start": 1768574183850,
+      "end": 1768574183850,
+      "order": "normal"
+    },
+    {
+      "name": "nuxt:remove-plugin-metadata",
+      "start": 1768574183850,
+      "end": 1768574183850,
+      "order": "normal"
+    },
+    {
+      "name": "vite:define",
+      "result": "import { defineAsyncComponent } from \"vue\";\nexport const islandComponents = false ? {} : {};\n",
+      "start": 1768574183850,
+      "end": 1768574183875,
+      "order": "normal-normal",
+      "sourcemaps": "{\n  \"version\": 3,\n  \"sources\": [\"virtual:nuxt:%2FUsers%2Fshoebghori%2FDesktop%2FGhori%2Falokai%2Falokai-odoo-sdk%2Fplayground-nuxt%2F.nuxt%2Fcomponents.islands.mjs\"],\n  \"sourcesContent\": [\"import { defineAsyncComponent } from 'vue'\\nexport const islandComponents = import.meta.client ? {} : {\\n\\n}\"],\n  \"mappings\": \"AAAA,SAAS,4BAA4B;AAC9B,aAAM,mBAAmB,QAAqB,CAAC,IAAI,CAE1D;\",\n  \"names\": []\n}\n"
+    },
+    {
+      "name": "nuxt:imports-transform",
+      "start": 1768574183875,
+      "end": 1768574183875,
+      "order": "post"
+    },
+    {
+      "name": "nuxt:imports-transform",
+      "start": 1768574183875,
+      "end": 1768574183875,
+      "order": "post"
+    },
+    {
+      "name": "unctx:transform",
+      "start": 1768574183875,
+      "end": 1768574183876,
+      "order": "post-normal"
+    },
+    {
+      "name": "unctx:transform",
+      "start": 1768574183875,
+      "end": 1768574183876,
+      "order": "post-normal"
+    },
+    {
+      "name": "nuxt:components:imports",
+      "start": 1768574183876,
+      "end": 1768574183876,
+      "order": "post"
+    },
+    {
+      "name": "nuxt:tree-shake-template",
+      "start": 1768574183876,
+      "end": 1768574183876,
+      "order": "post"
+    },
+    {
+      "name": "nuxt:components-loader",
+      "start": 1768574183876,
+      "end": 1768574183876,
+      "order": "post"
+    },
+    {
+      "name": "vite:reporter",
+      "start": 1768574183876,
+      "end": 1768574183876,
+      "order": "normal"
+    }
+  ]
+}

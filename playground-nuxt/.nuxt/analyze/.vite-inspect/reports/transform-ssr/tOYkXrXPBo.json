@@ -1,0 +1,90 @@
+{
+  "resolvedId": "/Users/shoebghori/Desktop/Ghori/alokai/alokai-odoo-sdk/node_modules/@unhead/vue/dist/shared/vue.BVUAdATk.mjs",
+  "transforms": [
+    {
+      "name": "vite:load-fallback",
+      "result": "import { getCurrentInstance } from 'vue';\nimport { u as useHead } from './vue.Bm-NbY4b.mjs';\n\nconst VueHeadMixin = {\n  created() {\n    let source = false;\n    const instance = getCurrentInstance();\n    if (!instance)\n      return;\n    const options = instance.type;\n    if (!options || !(\"head\" in options))\n      return;\n    source = typeof options.head === \"function\" ? () => options.head.call(instance.proxy) : options.head;\n    source && useHead(source);\n  }\n};\n\nexport { VueHeadMixin as V };\n",
+      "start": 1768574183861,
+      "end": 1768574183869,
+      "sourcemaps": null
+    },
+    {
+      "name": "vite:esbuild",
+      "start": 1768574183869,
+      "end": 1768574183869,
+      "order": "normal"
+    },
+    {
+      "name": "vite:vue",
+      "start": 1768574183869,
+      "end": 1768574183869,
+      "order": "normal-normal"
+    },
+    {
+      "name": "nuxt:remove-plugin-metadata",
+      "start": 1768574183869,
+      "end": 1768574183869,
+      "order": "normal"
+    },
+    {
+      "name": "nuxt:remove-plugin-metadata",
+      "start": 1768574183869,
+      "end": 1768574183869,
+      "order": "normal"
+    },
+    {
+      "name": "vite:define",
+      "start": 1768574183869,
+      "end": 1768574183869,
+      "order": "normal-normal"
+    },
+    {
+      "name": "nuxt:imports-transform",
+      "start": 1768574183869,
+      "end": 1768574183869,
+      "order": "post"
+    },
+    {
+      "name": "nuxt:imports-transform",
+      "start": 1768574183869,
+      "end": 1768574183869,
+      "order": "post"
+    },
+    {
+      "name": "unctx:transform",
+      "start": 1768574183869,
+      "end": 1768574183869,
+      "order": "post-normal"
+    },
+    {
+      "name": "unctx:transform",
+      "start": 1768574183869,
+      "end": 1768574183869,
+      "order": "post-normal"
+    },
+    {
+      "name": "nuxt:components:imports",
+      "start": 1768574183869,
+      "end": 1768574183869,
+      "order": "post"
+    },
+    {
+      "name": "nuxt:tree-shake-template",
+      "start": 1768574183869,
+      "end": 1768574183869,
+      "order": "post"
+    },
+    {
+      "name": "nuxt:components-loader",
+      "start": 1768574183869,
+      "end": 1768574183869,
+      "order": "post"
+    },
+    {
+      "name": "vite:reporter",
+      "start": 1768574183869,
+      "end": 1768574183869,
+      "order": "normal"
+    }
+  ]
+}

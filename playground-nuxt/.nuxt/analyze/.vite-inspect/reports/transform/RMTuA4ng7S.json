@@ -1,0 +1,84 @@
+{
+  "resolvedId": "/Users/shoebghori/Desktop/Ghori/alokai/alokai-odoo-sdk/node_modules/nuxt/dist/app/composables/head.js",
+  "transforms": [
+    {
+      "name": "vite:load-fallback",
+      "result": "export {\n  injectHead,\n  useHead,\n  useServerHead,\n  useSeoMeta,\n  useServerSeoMeta,\n  useHeadSafe,\n  useServerHeadSafe\n} from \"#unhead/composables\";\n",
+      "start": 1768574183037,
+      "end": 1768574183108,
+      "sourcemaps": null
+    },
+    {
+      "name": "vite:esbuild",
+      "start": 1768574183108,
+      "end": 1768574183108,
+      "order": "normal"
+    },
+    {
+      "name": "vite:vue",
+      "start": 1768574183108,
+      "end": 1768574183108,
+      "order": "normal-normal"
+    },
+    {
+      "name": "nuxt:remove-plugin-metadata",
+      "start": 1768574183108,
+      "end": 1768574183108,
+      "order": "normal"
+    },
+    {
+      "name": "nuxt:module-preload-polyfill",
+      "start": 1768574183108,
+      "end": 1768574183108,
+      "order": "normal"
+    },
+    {
+      "name": "vite:define",
+      "start": 1768574183108,
+      "end": 1768574183108,
+      "order": "normal-normal"
+    },
+    {
+      "name": "nuxt:imports-transform",
+      "start": 1768574183108,
+      "end": 1768574183108,
+      "order": "post"
+    },
+    {
+      "name": "unctx:transform",
+      "start": 1768574183108,
+      "end": 1768574183108,
+      "order": "post-normal"
+    },
+    {
+      "name": "nuxt:runtime-paths-dep",
+      "start": 1768574183108,
+      "end": 1768574183108,
+      "order": "post"
+    },
+    {
+      "name": "nuxt:components:imports",
+      "start": 1768574183108,
+      "end": 1768574183108,
+      "order": "post"
+    },
+    {
+      "name": "nuxt:components-loader",
+      "start": 1768574183108,
+      "end": 1768574183108,
+      "order": "post"
+    },
+    {
+      "name": "nuxt:tree-shake-composables:transform",
+      "start": 1768574183108,
+      "end": 1768574183108,
+      "order": "post-normal"
+    },
+    {
+      "name": "vite:reporter",
+      "start": 1768574183108,
+      "end": 1768574183108,
+      "order": "normal"
+    }
+  ]
+}
